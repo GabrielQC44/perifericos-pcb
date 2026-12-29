@@ -7,5 +7,6 @@ PCBs de periféricos para PC, hechas en KiCad 10.
 - [Macropad](01-macropad): 9 teclas, perilla y RGB
 - [Teclado 65 %](02-teclado-65): ISO español, hot-swap, con el RP2040 en la propia placa
 - [Audífonos USB](03-audifonos-usb): la placa de audio que va dentro de la copa
+- [Mouse](04-mouse): sensor PMW3360, RP2040 y rueda con clic
 
-Por ahora todo es diseño: pasan ERC y DRC, pero no he fabricado ninguna. Lo siguiente es un mouse y, más adelante, un teclado completo.
+Por ahora todo es diseño: pasan ERC y DRC, pero no he fabricado ninguna. Más adelante, un teclado completo.
