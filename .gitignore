@@ -1,0 +1,10 @@
+# Archivos locales y temporales de KiCad
+*.lck
+*.kicad_prl
+.history/
+*-backups/
+_autosave-*
+fp-info-cache
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*.wrl.off
