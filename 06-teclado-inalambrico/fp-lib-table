@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "teclado-inalambrico")(type "KiCad")(uri "${KIPRJMOD}/teclado-inalambrico.pretty")(options "")(descr "Huellas propias del teclado"))
+)
