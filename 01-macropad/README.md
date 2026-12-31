@@ -1,10 +1,10 @@
 # Macropad 3×3
 
-![Macropad](imagenes/vista-3d.png)
+![Macropad](imagenes/carcasa.png)
 
 Nueve teclas MX hot-swap, una perilla EC11 y un LED por tecla, con un RP2040-Zero como controlador. La placa mide 61 × 87 mm y es de dos capas.
 
-[Esquemático en PDF](esquematico.pdf) · [Lista de materiales](lista-de-materiales.csv) · [Cara inferior](imagenes/cara-inferior.png)
+[Esquemático en PDF](esquematico.pdf) · [Lista de materiales](lista-de-materiales.csv) · [Cara inferior](imagenes/cara-inferior.png) · [Placa sin carcasa](imagenes/vista-3d.png)
 
 ## Pines
 
@@ -27,10 +27,19 @@ LED4, LED5 y LED6 van en orden inverso (bajo SW6, SW5 y SW4) porque la cadena ha
 
 El RP2040-Zero tiene componentes por debajo, así que va sobre tiras de pines y no soldado plano.
 
+## Carcasa
+
+![Despiece](imagenes/despiece.png)
+
+Son dos piezas para imprimir en 3D: [tapa](carcasa/tapa.stl) y [base](carcasa/base.stl). La tapa sujeta los interruptores y se atornilla desde abajo con seis tornillos M2×8 autorroscantes. Los dos agujeros de arriba son para llegar a BOOT y RESET con un clip.
+
+Todavía no la he impreso.
+
 ## Falta
 
 - Imprimirla a escala 1:1 y probar encima el módulo, un zócalo y la perilla
 - Preguntar al fabricante si acepta 0,247 mm entre los contactos del LED y el corte de la placa
-- Firmware, carcasa y gerbers
+- Imprimir la carcasa y ajustar holguras
+- Firmware y gerbers
 
 Medidas y pines sacados del [plano del zócalo Kailh](https://atta.szlcsc.com/upload/public/pdf/source/20221101/4EDD6C60B6ADE24F38491FFDD9B635E1.pdf), el [esquema del RP2040-Zero](https://files.waveshare.com/upload/4/4c/RP2040_Zero.pdf) y la [hoja de datos del LED](https://akizukidenshi.com/goodsaffix/sk6812mini-e.pdf).
